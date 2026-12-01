@@ -160,6 +160,7 @@
 +.flibusta.is
 +.flipboard.com
 +.fluke.com
++.fluxer.com
 +.formula1.com
 +.forum.nura.biz
 +.forum.voynaplemyon.com
