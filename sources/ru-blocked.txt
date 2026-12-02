@@ -162,6 +162,7 @@
 +.flipboard.com
 +.fluke.com
 +.fluxer.com
++.fluxer.app
 +.formula1.com
 +.forum.nura.biz
 +.forum.voynaplemyon.com
