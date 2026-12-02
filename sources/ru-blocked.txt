@@ -92,6 +92,7 @@
 +.cock.li
 +.colta.ru
 +.connect.pwc.com
++.community-scripts.org
 +.coursehero.com
 +.crunchyroll.com
 +.currencyguide.eu
